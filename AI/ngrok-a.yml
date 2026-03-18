@@ -1,0 +1,10 @@
+version: "2"
+authtoken: 38rllS3qpK3aUX0mHpfbSIIn1Lm_86Gw1wekQUt6TkkRsb31P
+tunnels:
+  service-a:
+    proto: http
+    addr: 50051
+    domain: inger-sacred-diffusedly.ngrok-free.dev
+    schemes:
+      - https
+    app_protocol: http2

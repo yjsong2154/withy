@@ -1,0 +1,650 @@
+[
+  {
+    "user_id": 1,
+    "persona": "Action_Junkie",
+    "interactions": [
+      {
+        "movie_id": 1,
+        "timestamp": 1767033886,
+        "raw_genres": [
+          "Action",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 2,
+        "timestamp": 1767125729,
+        "raw_genres": [
+          "Action",
+          "Crime"
+        ]
+      },
+      {
+        "movie_id": 3,
+        "timestamp": 1767274597,
+        "raw_genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 4,
+        "timestamp": 1767443314,
+        "raw_genres": [
+          "Action",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 5,
+        "timestamp": 1767472790,
+        "raw_genres": [
+          "Action",
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 6,
+        "timestamp": 1767641628,
+        "raw_genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      },
+      {
+        "movie_id": 7,
+        "timestamp": 1767689987,
+        "raw_genres": [
+          "Action",
+          "Sci-Fi",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 8,
+        "timestamp": 1767696816,
+        "raw_genres": [
+          "Action",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 9,
+        "timestamp": 1767816006,
+        "raw_genres": [
+          "Drama",
+          "Action",
+          "Sport"
+        ]
+      },
+      {
+        "movie_id": 10,
+        "timestamp": 1767916487,
+        "raw_genres": [
+          "Action",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 11,
+        "timestamp": 1768072978,
+        "raw_genres": [
+          "Action",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 12,
+        "timestamp": 1768101733,
+        "raw_genres": [
+          "Action",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "movie_id": 13,
+        "timestamp": 1768269208,
+        "raw_genres": [
+          "Action",
+          "Adventure",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 14,
+        "timestamp": 1768430375,
+        "raw_genres": [
+          "Action",
+          "Comedy",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 15,
+        "timestamp": 1768598565,
+        "raw_genres": [
+          "Animation",
+          "Adventure",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 16,
+        "timestamp": 1768696253,
+        "raw_genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": 2,
+    "persona": "Indie_Buff",
+    "interactions": [
+      {
+        "movie_id": 17,
+        "timestamp": 1767115181,
+        "raw_genres": [
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 18,
+        "timestamp": 1767199394,
+        "raw_genres": [
+          "Romantic Comedy",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 19,
+        "timestamp": 1767317628,
+        "raw_genres": [
+          "Drama",
+          "Romance",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 20,
+        "timestamp": 1767354876,
+        "raw_genres": [
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 21,
+        "timestamp": 1767422129,
+        "raw_genres": [
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 22,
+        "timestamp": 1767525841,
+        "raw_genres": [
+          "Drama",
+          "Indie"
+        ]
+      },
+      {
+        "movie_id": 23,
+        "timestamp": 1767564900,
+        "raw_genres": [
+          "Comedy",
+          "Drama",
+          "Indie"
+        ]
+      },
+      {
+        "movie_id": 24,
+        "timestamp": 1767600192,
+        "raw_genres": [
+          "Thriller",
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 25,
+        "timestamp": 1767719534,
+        "raw_genres": [
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 26,
+        "timestamp": 1767869171,
+        "raw_genres": [
+          "Drama",
+          "Romance",
+          "Indie"
+        ]
+      },
+      {
+        "movie_id": 27,
+        "timestamp": 1767919025,
+        "raw_genres": [
+          "Drama",
+          "Indie"
+        ]
+      },
+      {
+        "movie_id": 28,
+        "timestamp": 1768054499,
+        "raw_genres": [
+          "Thriller",
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 29,
+        "timestamp": 1768070156,
+        "raw_genres": [
+          "Romantic Comedy"
+        ]
+      },
+      {
+        "movie_id": 30,
+        "timestamp": 1768221559,
+        "raw_genres": [
+          "Drama",
+          "Foreign"
+        ]
+      },
+      {
+        "movie_id": 31,
+        "timestamp": 1768307595,
+        "raw_genres": [
+          "Horror",
+          "Indie"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": 3,
+    "persona": "Indie_Buff",
+    "interactions": [
+      {
+        "movie_id": 32,
+        "timestamp": 1767160117,
+        "raw_genres": [
+          "Comedy",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 28,
+        "timestamp": 1767199822,
+        "raw_genres": [
+          "Thriller",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 33,
+        "timestamp": 1767329798,
+        "raw_genres": [
+          "Romantic",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 19,
+        "timestamp": 1767338569,
+        "raw_genres": [
+          "Drama",
+          "Romance"
+        ]
+      },
+      {
+        "movie_id": 20,
+        "timestamp": 1767508951,
+        "raw_genres": [
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 34,
+        "timestamp": 1767654589,
+        "raw_genres": [
+          "Drama",
+          "Mystery"
+        ]
+      },
+      {
+        "movie_id": 25,
+        "timestamp": 1767826658,
+        "raw_genres": [
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 31,
+        "timestamp": 1767888149,
+        "raw_genres": [
+          "Horror",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 21,
+        "timestamp": 1768010226,
+        "raw_genres": [
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 35,
+        "timestamp": 1768050841,
+        "raw_genres": [
+          "Drama",
+          "Music"
+        ]
+      },
+      {
+        "movie_id": 23,
+        "timestamp": 1768113619,
+        "raw_genres": [
+          "Drama",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 24,
+        "timestamp": 1768177937,
+        "raw_genres": [
+          "Thriller",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 36,
+        "timestamp": 1768184850,
+        "raw_genres": [
+          "Animation",
+          "Family"
+        ]
+      },
+      {
+        "movie_id": 37,
+        "timestamp": 1768259656,
+        "raw_genres": [
+          "Fantasy",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 38,
+        "timestamp": 1768292347,
+        "raw_genres": [
+          "Animation",
+          "Action"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": 4,
+    "persona": "Animation_Kid",
+    "interactions": [
+      {
+        "movie_id": 39,
+        "timestamp": 1766993939,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 36,
+        "timestamp": 1767106613,
+        "raw_genres": [
+          "Animation",
+          "Fantasy"
+        ]
+      },
+      {
+        "movie_id": 40,
+        "timestamp": 1767265386,
+        "raw_genres": [
+          "Animation",
+          "Musical"
+        ]
+      },
+      {
+        "movie_id": 41,
+        "timestamp": 1767291998,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 42,
+        "timestamp": 1767364012,
+        "raw_genres": [
+          "Animation",
+          "Fantasy"
+        ]
+      },
+      {
+        "movie_id": 43,
+        "timestamp": 1767516108,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 44,
+        "timestamp": 1767616319,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 45,
+        "timestamp": 1767769966,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 46,
+        "timestamp": 1767897068,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 47,
+        "timestamp": 1768056662,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 48,
+        "timestamp": 1768092860,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 49,
+        "timestamp": 1768112780,
+        "raw_genres": [
+          "Animation",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 50,
+        "timestamp": 1768181997,
+        "raw_genres": [
+          "Animation",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 51,
+        "timestamp": 1768349228,
+        "raw_genres": [
+          "Animation",
+          "Action"
+        ]
+      },
+      {
+        "movie_id": 52,
+        "timestamp": 1768418678,
+        "raw_genres": [
+          "Romance",
+          "Drama"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": 5,
+    "persona": "Horror_Fan",
+    "interactions": [
+      {
+        "movie_id": 53,
+        "timestamp": 1767130804,
+        "raw_genres": [
+          "Horror",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 54,
+        "timestamp": 1767199689,
+        "raw_genres": [
+          "Horror",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 55,
+        "timestamp": 1767276638,
+        "raw_genres": [
+          "Horror",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 56,
+        "timestamp": 1767412153,
+        "raw_genres": [
+          "Horror",
+          "Thriller"
+        ]
+      },
+      {
+        "movie_id": 57,
+        "timestamp": 1767455364,
+        "raw_genres": [
+          "Horror",
+          "Mystery"
+        ]
+      },
+      {
+        "movie_id": 58,
+        "timestamp": 1767577877,
+        "raw_genres": [
+          "Horror",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 59,
+        "timestamp": 1767671346,
+        "raw_genres": [
+          "Horror",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 60,
+        "timestamp": 1767695412,
+        "raw_genres": [
+          "Horror",
+          "Mystery"
+        ]
+      },
+      {
+        "movie_id": 61,
+        "timestamp": 1767848038,
+        "raw_genres": [
+          "Horror",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 62,
+        "timestamp": 1767864902,
+        "raw_genres": [
+          "Horror",
+          "Sci-Fi"
+        ]
+      },
+      {
+        "movie_id": 63,
+        "timestamp": 1767874722,
+        "raw_genres": [
+          "Horror",
+          "Drama"
+        ]
+      },
+      {
+        "movie_id": 64,
+        "timestamp": 1767881730,
+        "raw_genres": [
+          "Thriller",
+          "Adventure"
+        ]
+      },
+      {
+        "movie_id": 65,
+        "timestamp": 1767904929,
+        "raw_genres": [
+          "Horror",
+          "Comedy"
+        ]
+      },
+      {
+        "movie_id": 66,
+        "timestamp": 1767927848,
+        "raw_genres": [
+          "Horror",
+          "Mystery"
+        ]
+      },
+      {
+        "movie_id": 67,
+        "timestamp": 1767939570,
+        "raw_genres": [
+          "Horror",
+          "Thriller"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "genres": [
+    {
+      "id": 23,
+      "name": "SF",
+      "code": 878,
+      "type": "OTT"
+    },
+    {
+      "id": 37,
+      "name": "SF & 판타지",
+      "code": 10765,
+      "type": "OTT"
+    },
+    {
+      "id": 17,
+      "name": "가족",
+      "code": 10751,
+      "type": "OTT"
+    },
+    {
+      "id": 27,
+      "name": "공포",
+      "code": 27,
+      "type": "OTT"
+    },
+    {
+      "id": 33,
+      "name": "기타",
+      "code": 10770,
+      "type": "OTT"
+    },
+    {
+      "id": 41,
+      "name": "뉴스",
+      "code": 10763,
+      "type": "OTT"
+    },
+    {
+      "id": 20,
+      "name": "다큐멘터리",
+      "code": 99,
+      "type": "OTT"
+    },
+    {
+      "id": 19,
+      "name": "드라마",
+      "code": 18,
+      "type": "OTT"
+    },
+    {
+      "id": 25,
+      "name": "로맨스",
+      "code": 10749,
+      "type": "OTT"
+    },
+    {
+      "id": 34,
+      "name": "리얼리티",
+      "code": 10764,
+      "type": "OTT"
+    },
+    {
+      "id": 31,
+      "name": "미스터리",
+      "code": 9648,
+      "type": "OTT"
+    },
+    {
+      "id": 18,
+      "name": "범죄",
+      "code": 80,
+      "type": "OTT"
+    },
+    {
+      "id": 30,
+      "name": "서부",
+      "code": 37,
+      "type": "OTT"
+    },
+    {
+      "id": 26,
+      "name": "스릴러",
+      "code": 53,
+      "type": "OTT"
+    },
+    {
+      "id": 16,
+      "name": "애니메이션",
+      "code": 16,
+      "type": "OTT"
+    },
+    {
+      "id": 22,
+      "name": "액션",
+      "code": 28,
+      "type": "OTT"
+    },
+    {
+      "id": 36,
+      "name": "액션 & 어드벤처",
+      "code": 10759,
+      "type": "OTT"
+    },
+    {
+      "id": 39,
+      "name": "연속극",
+      "code": 10766,
+      "type": "OTT"
+    },
+    {
+      "id": 21,
+      "name": "음악",
+      "code": 10402,
+      "type": "OTT"
+    },
+    {
+      "id": 40,
+      "name": "전쟁 & 정치",
+      "code": 10768,
+      "type": "OTT"
+    },
+    {
+      "id": 15,
+      "name": "코미디",
+      "code": 35,
+      "type": "OTT"
+    },
+    {
+      "id": 35,
+      "name": "키즈",
+      "code": 10762,
+      "type": "OTT"
+    },
+    {
+      "id": 38,
+      "name": "토크쇼",
+      "code": 10767,
+      "type": "OTT"
+    },
+    {
+      "id": 24,
+      "name": "판타지",
+      "code": 14,
+      "type": "OTT"
+    }
+  ]
+}

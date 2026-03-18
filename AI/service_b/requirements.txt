@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+httpx
+python-dotenv
+pydantic
+sqlalchemy
+pymysql
+torch
+numpy
+scipy
+wikipedia-api
+beautifulsoup4

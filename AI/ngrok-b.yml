@@ -1,0 +1,7 @@
+version: "2"
+authtoken: 38rm27Umr2VIwImMJQolULpCAH0_Qn2JuY3siw1Y5mFPaYxF
+tunnels:
+  service-b:
+    proto: http
+    addr: 9900
+    domain: dino-granulocytic-lyda.ngrok-free.dev

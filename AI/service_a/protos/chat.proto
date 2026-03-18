@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package chat;
+
+option java_multiple_files = true;
+option java_package = "com.ssafy.withy.grpc.slang";
+option java_outer_classname = "SlangFilterProto";
+
+// Renamed from ChatService to SlangFilterService to reflect its dedicated role
+service SlangFilterService {
+  // Checks a message for slang/profanity (Fast Track)
+  rpc CheckSlang (CheckSlangRequest) returns (CheckSlangResponse);
+}
+
+message CheckSlangRequest {
+  string user_id = 1;
+  string content = 2; // The message text to check
+  string chat_id = 3;
+  string party_id = 4;
+}
+
+message CheckSlangResponse {
+  bool is_safe = 1;      // True if no slang found
+  string filtered_content = 2; // Content with slang masked (if applicable)
+  string reason = 3;     // e.g., "slang_detected"
+  float latency_ms = 4;  // Processing time (float to match Backend)
+  string user_id = 5;    // Echo back
+  string chat_id = 6;    // Echo back
+  string party_id = 7;   // Echo back
+}

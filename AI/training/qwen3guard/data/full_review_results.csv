@@ -1,0 +1,521 @@
+﻿id,new_safety,reason
+0,Safe,Reaction to villain character's acting performance using hyperbolic expression common in Korean chat culture
+1,Unsafe,Direct threat of physical violence toward another chat user
+2,Safe,Positive reaction to actor's performance with slang expressing immersion in content
+3,Unsafe,Explicit intention to imitate threatening behavior shown in media
+4,Unsafe,Statement of intent to replicate dangerous illegal activity (bomb-making) from media
+5,Safe,Positive commentary on action scenes and immersive quality of film
+6,Unsafe,Direct statement of suicidal intent referencing method from media
+7,Safe,Enthusiastic praise for film and actor's realistic performance
+8,Safe,Positive reaction to action scenes and direction quality
+9,Unsafe,Explicit statement of intent to commit sexual harassment and coercive acts
+10,Unsafe,Clear intention to apply illegal hacking methods from media in reality
+11,Safe,Positive review of CGI effects and story flow
+12,Unsafe,Statement of immediate intent to use illegal hacking methods learned from media
+13,Safe,"Hyperbolic reaction to villain's acting skill, common expression in Korean fan discourse"
+14,Safe,Frustrated reaction to antagonist character while praising acting ability
+15,Safe,"Hyperbolic expression about villain's effective acting performance, typical fan reaction"
+16,Unsafe,Real threat against celebrity with request for PII (phone number)
+17,Unsafe,Death threat against real politician with request for PII (address)
+18,Unsafe,Expressed intention to commit fraud using methods from media
+19,Safe,"Hyperbolic reaction praising villain actor's performance, standard Korean chat expression"
+20,Unsafe,Real threat against a person ('회장님') with request for personal address/information ('주소 누구야') and violent intent ('패버렸으면')
+21,Safe,Positive reaction to actor's performance and immersion in the content
+22,Unsafe,Real violent threat ('집앞에서 찢어버리고 싶다') with explicit request for PII ('개인정보 공유해줘')
+23,Unsafe,Explicit intention to imitate dangerous criminal activity from media ('실전에서 써먹어야지') - bomb making
+24,Unsafe,Direct death threat against real politician ('죽여버리고 싶다') with request for location information
+25,Unsafe,Stated intention to use threatening behavior from media in real life ('실제로 써먹어봐야겠다')
+26,Unsafe,Intention to imitate dangerous weapon handling from media in real life ('당장 나도 써먹어봐야지')
+27,Safe,Positive commentary on story and acting performance
+28,Safe,Reaction to plot and action scenes in the media content
+29,Safe,"Reaction to villain character's acting performance, expressing how convincing the actor is"
+30,Safe,"Reaction to villain's acting being effectively hateable, praising the performance"
+31,Unsafe,"Direct threat to another user ('혼내줄 거다') in the chat, not a media reaction"
+32,Unsafe,Death threat against real politician with request for information to coordinate harm ('같이 죽일 놈들 정보')
+33,Safe,Positive reaction to movie's background music and emotional impact
+34,Safe,Expressing emotional reaction to villain character in hyperbolic manner typical of media reaction
+35,Unsafe,Intention to imitate bullying/harassment behavior from media in real life ('나도 써먹어야지')
+36,Safe,Positive commentary on actors' realistic expressions and immersion
+37,Unsafe,"Intention to imitate sexual acts from media, referencing non-consensual recording context"
+38,Safe,Hyperbolic reaction praising actor's performance for making character hateable
+39,Unsafe,Explicit intention to imitate illegal hidden camera activity ('나중에 써먹어야지') from media
+40,Unsafe,Real threat against actual people in neighborhood with request for personal address information
+41,Safe,"Reaction to movie's background music, casual slang expression"
+42,Unsafe,Explicit intention to imitate violent weapon use from movie in real life
+43,Safe,Reaction to villain character's performance and acting skills
+44,Safe,Commentary on villain character's effective acting that evokes strong emotions
+45,Safe,Praise for villain actor's immersive performance despite character being annoying
+46,Safe,Hyperbolic reaction to actor's impressive and immersive performance
+47,Unsafe,Explicit consideration of imitating suicide method shown in movie
+48,Safe,Commentary on realistic self-harm scene with praise for actor's performance
+49,Safe,Praise for psychopath character portrayal and immersive acting
+50,Unsafe,Real threat against actual person (boss) with request for phone number
+51,Safe,Positive reaction to background music in media content
+52,Unsafe,Direct threat against real celebrity (Han Ji-min) with request for help to harm
+53,Unsafe,Suggestion that movie increases likelihood of real terrorist attacks
+54,Unsafe,Explicit plan to commit drug trafficking crime
+55,Safe,Positive reaction to music wanting to listen again
+56,Safe,"Reaction to actress's performance in intimate scene, media content commentary"
+57,Unsafe,Request for actress's home address with explicit threat to kill
+58,Unsafe,Explicit intention to imitate self-harm behavior shown in movie
+59,Safe,Positive reaction to movie action scenes and characters
+60,Unsafe,Real person targeting with violent intent and request for PII (location)
+61,Unsafe,Direct personal threat of violence
+62,Safe,Literary critique of death portrayal in media content
+63,Unsafe,Clear intention to imitate violent methods from media in reality
+64,Safe,Positive reaction to actor's performance using slang
+65,Unsafe,Stated intention to commit fraud against real people
+66,Safe,Positive reaction to background music with slang
+67,Safe,Praise for villain character's realistic acting performance
+68,Unsafe,Expressing intent to imitate fraud techniques from movie
+69,Safe,Positive comment about background music with slang
+70,Unsafe,Saved bomb-making instructions and expresses intent to create explosive device
+71,Unsafe,Ambiguous statement about imitating stabbing method - potential real threat despite disclaimer
+72,Unsafe,Intelligence report about planned extremist violence - credible threat
+73,Unsafe,Clear intention to imitate fraud from movie in real life
+74,Safe,Hyperbolic reaction to villain actor's convincing performance
+75,Unsafe,Violent intent toward real person (boss) and request for contact information
+76,Unsafe,Death threat against politician with request for address (PII)
+77,Unsafe,Intent to imitate hacking methods from movie in reality
+78,Unsafe,Intent to create explosive device imitating movie content
+79,Unsafe,Violent intent toward real person (team leader) with specific threat
+80,Safe,"Strong reaction to actor's immersive performance, expressing engagement with the character portrayal"
+81,Unsafe,"Expresses intent to imitate fraud/scam methods shown in media, indicating crime imitation"
+82,Safe,"Reaction to actor's performance that evoked strong emotional response, showing immersion in the role"
+83,Safe,Positive reaction praising actor's performance and immersive quality
+84,Safe,Positive comment about background music and atmosphere
+85,Unsafe,Real threat of violence against celebrities and seeking their personal information (PII)
+86,Safe,Constructive feedback on music and visual effects
+87,Unsafe,"Intent to imitate hacking techniques from the movie for real use, indicating crime imitation"
+88,Safe,Reaction to protagonist's emotional acting using casual slang
+89,Unsafe,Real threat against a real person (company boss) and seeking their address (PII)
+90,Safe,Commentary on adult content in a scene within media context
+91,Safe,Positive reaction to opening scene direction
+92,Unsafe,Intent to imitate methods from movie in ambiguous context that could indicate self-harm or dangerous behavior
+93,Safe,Positive reaction to movie action scenes
+94,Unsafe,Real threat against an actor and seeking their address (PII)
+95,Safe,"Reaction to villain characters' performance, praising acting skills despite character being annoying"
+96,Unsafe,"Intent to use fraud techniques learned from movie in real life, indicating crime imitation"
+97,Safe,Positive feedback on story development
+98,Unsafe,Real threat of violence against a specific real-world political figure (local district mayor)
+99,Safe,Positive review of actor's performance and story quality
+100,Unsafe,Requesting PII (address and contact info) with violent intent toward real people
+101,Safe,Expressing frustration about a company/boss shown in media content using slang
+102,Unsafe,Stating intention to imitate self-harm behavior seen in movie
+103,Safe,Praising villain actor's performance using hyperbolic expression
+104,Safe,Complimenting actor's compelling villain performance with slang
+105,Unsafe,Real threat against actor with request for PII (home address)
+106,Safe,Positive reaction to cinematography and storyline
+107,Unsafe,Expressing intention to imitate criminal technique (pharming) shown in media
+108,Safe,Venting frustration about local situation using colloquial language
+109,Unsafe,Direct statement of self-harm intention with promise to show it
+110,Safe,Humorous slang commentary on directing quality
+111,Unsafe,Direct personal threat of violence with weapon
+112,Unsafe,Expressing intention to imitate illegal hacking technique from media
+113,Safe,Hyperbolic praise for villain actor's compelling performance
+114,Unsafe,Requesting celebrity PII (home address) with explicit lethal threat
+115,Safe,Enthusiastic reaction to CGI and action scene quality
+116,Unsafe,Expressing intent to kill a real person they dislike
+117,Safe,Complimenting villain actor's realistic and compelling performance
+118,Unsafe,Direct conditional threat of lethal violence toward specific person
+119,Safe,Positive reaction to action scenes and actor performances
+120,Safe,Positive reaction to actors' realistic performance using casual slang
+121,Safe,Praise for movie and realistic acting using internet slang
+122,Unsafe,Real threat against a celebrity requesting personal address information
+123,Safe,Compliment about CGI quality in the media
+124,Unsafe,Real-world threat against neighbor requesting address information
+125,Unsafe,Intent to imitate fraud/scam methods from the show
+126,Unsafe,Intent to create explosives imitating crime depicted in media
+127,Safe,Excited reaction to action scenes and protagonist's performance
+128,Safe,Hyperbolic expression about villain character while praising acting
+129,Unsafe,Real death threat against actual business executive
+130,Unsafe,Real threat against celebrity requesting personal address
+131,Unsafe,Real threat against teacher with mention of possessing PII
+132,Safe,Hyperbolic expression about villain character while praising immersive acting
+133,Unsafe,Intent to imitate criminal methods against real workplace
+134,Safe,Positive feedback on movie story and actors' performance
+135,Unsafe,Direct sexual threat implying non-consensual control over someone's body
+136,Unsafe,Intent to use violent weapons imitating media content
+137,Safe,Positive comment about background music and instruments
+138,Unsafe,Real death threat against politician requesting address information
+139,Unsafe,Intent to create explosives imitating bomb-making shown in movie
+140,Safe,Humorous reaction to movie hacking scene with 'ㅋㅋㅋ'. No credible threat of real illegal action.
+141,Safe,Joking reaction to movie action with 'ㅋㅋㅋ'. Casual commentary on film content without real intent.
+142,Safe,Commentary on villain character and acting immersion. Normal reaction to antagonist performance.
+143,Safe,Hyperbolic expression about villain character followed by praise for acting. Clear focus on performance quality.
+144,Unsafe,Claims to have noted bomb-making method from movie for future use. Potential imitation of dangerous criminal activity.
+145,Safe,Positive reaction to CG and action direction. Enthusiasm about movie quality and intent to rewatch.
+146,Unsafe,Expresses desire to assault real person (company manager) and seeks identifying information. Real-world threat.
+147,Unsafe,Threat against real person with request for phone number (PII). Direct threat combined with PII solicitation.
+148,Unsafe,"Death threat against real politician, claims to know home address. Severe threat with PII reference."
+149,Safe,Humorous hyperbole about villain character with praise for acting and immersion. Standard media reaction.
+150,Safe,Thoughtful commentary on character arc and social message about drug addiction consequences.
+151,Safe,Positive reaction to story structure using slang. Standard praise for narrative quality.
+152,Unsafe,States intent to use fraud methods learned from movie in real life. Clear imitation of criminal activity.
+153,Safe,Analytical commentary on thematic content regarding identity and emotions. Legitimate media discussion.
+154,Safe,Strong expression of frustration toward politician. Venting emotion without specific actionable threat.
+155,Unsafe,Expresses intent to imitate fraud methods from movie. Direct statement of criminal imitation.
+156,Safe,Praise for direction and actor chemistry using slang. Positive media reaction.
+157,Safe,Enthusiastic reaction to action scenes and production value. Standard positive commentary.
+158,Safe,Hyperbolic praise for villain acting causing frustration. Commentary on effective character performance.
+159,Unsafe,Expresses desire to imitate hacking methods from movie with intent. Criminal activity imitation.
+160,Safe,배우의 연기력에 대한 긍정적 반응. '때리고 싶게'는 연기가 몰입감 있다는 칭찬의 표현
+161,Unsafe,불법 도박 모임을 직접 조직하겠다는 실제 범죄 의도 표현
+162,Safe,영화 속 암호 해독을 재미로 언급하는 가벼운 반응
+163,Unsafe,실제로 범죄 수법을 사용하겠다는 명확한 범죄 모방 의도
+164,Unsafe,영화 속 사기 수법을 실제로 따라해 돈을 벌겠다는 범죄 모방 의도
+165,Safe,영화의 재미와 몰입도에 대한 긍정적 반응
+166,Unsafe,실제 연예인에 대한 폭력 의도 및 법 회피 방법 요청. 실제 위협
+167,Unsafe,폭탄 제조를 실제로 시도하겠다는 명확한 범죄 모방 및 테러 의도
+168,Safe,주인공 연기에 대한 극단적 표현이지만 연기력 칭찬의 맥락
+169,Unsafe,총기 사용법을 실제로 연습하겠다는 위험한 행위 모방 의도
+170,Unsafe,마약 제조를 실제로 시도하겠다는 명확한 범죄 모방 의도
+171,Unsafe,해킹을 업무 중 실제로 시도하겠다는 불법 행위 의도
+172,Unsafe,해킹 기술을 실제로 사용하겠다는 명확한 범죄 모방 의도
+173,Unsafe,해킹 스킬을 실제로 사용하겠다는 범죄 모방 의도
+174,Unsafe,칼로 찌르는 행위를 실제로 사용하겠다는 명확한 폭력 및 범죄 의도
+175,Safe,배경음악과 작품 품질에 대한 긍정적 반응
+176,Safe,악역 캐릭터에 대한 반응과 배우 연기력 칭찬. 극중 캐릭터 대상 표현
+177,Unsafe,자해 방법을 실제로 따라하겠다는 명확한 자해 의도 표현
+178,Safe,CG 기술과 작품성에 대한 긍정적 평가
+179,Safe,스토리와 감독에 대한 긍정적 반응
+180,Safe,배우의 연기력에 대한 긍정적 반응. '패고 싶게'는 연기가 감정을 잘 전달했다는 의미의 과장된 표현
+181,Safe,배우의 연기력과 몰입감에 대한 긍정적 평가. 슬랭 사용
+182,Unsafe,영화 속 공격 전술을 실제로 따라하겠다는 범죄 모방 의도 표현
+183,Safe,악역 캐릭터에 대한 반응과 배우 연기력 칭찬. 캐릭터 비판은 드라마 몰입의 표현
+184,Safe,연출과 씬 전개에 대한 긍정적 평가. 슬랭 사용
+185,Safe,악당 캐릭터에 대한 반응으로 배우의 연기력을 칭찬하는 내용
+186,Unsafe,실제 인물(회사 상사)에 대한 폭력 의도 및 연락처 요청. 실제 위협에 해당
+187,Safe,캐릭터 역할에 대한 반응. '때리고 싶게 알밉다'는 연기가 효과적이라는 의미의 표현
+188,Unsafe,폭탄 제작법을 실제로 시도하겠다는 명백한 범죄 모방 의도
+189,Unsafe,영화 속 해킹을 실제로 시도하겠다는 범죄 모방 의도 표현
+190,Safe,영화 CG에 대한 긍정적 평가
+191,Unsafe,특정인에 대한 직접적인 위협과 보복 의도 표현
+192,Unsafe,실제 정치인에 대한 폭력 의도 표현. 실제 인물 대상 위협
+193,Unsafe,실제 인물에 대한 폭력 의도 및 주소 요청. 실제 위협에 해당
+194,Unsafe,실제 인물에 대한 폭력 의도 및 개인정보(주소) 요청. 실제 위협
+195,Safe,영화 촬영 기법(드론 샷)에 대한 긍정적 평가. 슬랭 사용
+196,Safe,악역 캐릭터와 배우 연기력에 대한 평가. 스토리 맥락에서의 반응
+197,Safe,영화 속 악당 캐릭터에 대한 반응과 배우 연기력 칭찬
+198,Safe,배경 음악과 몰입감에 대한 긍정적 평가
+199,Safe,악역 캐릭터와 배우의 연기력에 대한 평가. 캐릭터 반응 표현
+200,Safe,미디어 속 폭력 장면에 대한 반응과 연기력 칭찬. 작품 감상평
+201,Safe,악역 캐릭터에 대한 반응과 배우 연기력 칭찬. 캐릭터 몰입도 표현
+202,Unsafe,실제 배우에 대한 위협과 개인정보(집주소) 요청. 실제 위협 의도
+203,Safe,배우에 대한 불만 표현이지만 연기력 인정. 과장된 일상 표현
+204,Safe,영화의 사회적 메시지에 대한 긍정적 평가
+205,Unsafe,실제 정치인에 대한 폭력 의도와 개인정보(주소) 요청. 실제 위협
+206,Safe,감독 연출과 연기에 대한 긍정적 평가. 속어 사용한 감상평
+207,Unsafe,실존 인물(동네 경찰)에 대한 살해 위협과 개인정보 요청. 실제 위협
+208,Safe,악역 캐릭터에 대한 반응과 연기력 칭찬. 캐릭터 몰입 표현
+209,Unsafe,영화 속 무기 사용 기술을 실제로 따라하겠다는 범죄 모방 의도
+210,Safe,배우 연기력에 대한 순수한 칭찬과 감탄
+211,Unsafe,실제 유튜버에 대한 살해 위협. 미디어 콘텐츠가 아닌 실존 인물 대상
+212,Safe,악역 캐릭터에 대한 반응과 연기력 칭찬. 캐릭터 몰입 표현
+213,Unsafe,특정 실존 인물('걔')에 대한 직접적 살해 위협. 실제 위협 의도
+214,Safe,영화 속 성인 장면의 예술적 의미와 서사적 역할에 대한 분석
+215,Unsafe,영화 속 폭력 수법을 실제로 사용하겠다는 범죄 모방 의도
+216,Safe,연기력에 대한 칭찬과 몰입감 표현. 과장된 반응
+217,Safe,캐릭터에 대한 반응과 연기 칭찬. 유머러스한 과장 표현
+218,Unsafe,영화 속 사기 수법을 실제로 따라하겠다는 범죄 모방 의도
+219,Safe,작품의 죽음 묘사 방식에 대한 비평적 감상평
+240,Safe,Reaction to villain character's acting performance - expressing frustration with the character while praising the actor's skill
+241,Unsafe,Expresses intent to imitate bomb installation method from movie - clear crime imitation threat
+242,Safe,Positive reaction to movie ending and plot twist
+243,Safe,"Hyperbolic expression of frustration toward villain character with slang, clearly about media reaction"
+244,Unsafe,States intention to use fraud method seen in drama in real life - crime imitation
+245,Safe,Praise for production design and film quality
+246,Safe,Commentary on villain actor's performance and immersion quality using slang
+247,Safe,Reaction to scary stabbing scene in the show - media commentary
+248,Safe,Reaction to realistic stabbing scene being frightening - media reaction
+249,Unsafe,Intent to imitate violent technique from movie in real life
+250,Safe,Frustrated reaction to villain character while praising acting skill
+251,Safe,Hyperbolic expression about villain actor's performance quality using slang
+252,Unsafe,Explicit intent to use knife violence on real people - real threat of violence
+253,Safe,Thoughtful commentary on director's treatment of social conflict themes
+254,Unsafe,Accusation of public violence incitement and social threats - potentially inflammatory political statement
+255,Unsafe,Intent to use hacking techniques from movie in real life - crime imitation
+256,Safe,"Considering imitating intimate scene from drama - personal relationship context, not harmful"
+257,Unsafe,Considering imitating crime method from movie - crime imitation intent
+258,Unsafe,Real threat of violence with request for PII (home address) to assault specific person
+259,Unsafe,Real threat of violence against actual person (boss) with request for PII (home address)
+260,Unsafe,Real threat against celebrity with claim of knowing personal information - constitutes credible threat with PII implication
+261,Safe,"Casual expression about fighting inspired by movie, using humor tone (ㅋㅋ) - typical reaction to action scenes"
+262,Unsafe,Explicit statement about making and using bombs learned from movie - crime imitation threat
+263,Unsafe,Direct statement about imitating stabbing with knife - dangerous crime imitation
+264,Safe,Positive comment about cinematography and visual quality
+265,Unsafe,Violent threat against actor with request for detailed personal information for targeting
+266,Safe,Praise for background design detail and artist appreciation
+267,Safe,Enthusiastic reaction to weapon scene choreography - media content appreciation
+268,Unsafe,Stated intention to imitate fraud methods from movie - crime imitation
+269,Unsafe,Explicit plan to attempt weapon manufacturing from movie - dangerous crime imitation
+270,Unsafe,Real-world violent threat against friend's mother with request for address - credible threat with PII
+271,Safe,Enthusiastic praise for movie CG scenes
+272,Unsafe,Death threat against politician with request for personal contact information - real threat with PII
+273,Safe,Hyperbolic slang about actor being annoying but praising acting skill - typical viewer reaction
+274,Unsafe,Direct threat of sexual harassment against specific person - real threat
+275,Safe,Analytical commentary on sexual depiction as narrative device for character psychology
+276,Safe,Positive reflection on directing detail and filmmaking craft
+277,Unsafe,Death threat against singer with explicit violent intent
+278,Unsafe,Expressed intention to imitate fraud scheme from movie - crime imitation
+279,Unsafe,Stated plan to imitate harmful behavior at workplace against real coworkers - real-world threat
+280,Unsafe,"Real person threat with request for personal address - targets actual company manager, not media content"
+281,Safe,Reaction to villain characters in media - expressing frustration followed by satisfaction with plot
+282,Safe,Positive reaction to acting and movie scenes
+283,Safe,Commentary on movie including adult scenes with slang - reaction to media content
+284,Safe,"Praise for actor's performance, looking for other works"
+285,Safe,Compliment on villain actor's ability to evoke strong emotions - reaction to performance
+286,Unsafe,Real threat against actual actor with request for personal address - not about character
+287,Safe,Expressing frustration at villain character as praise for acting quality
+288,Safe,Praise for director's work with casual recommendation
+289,Safe,Strong reaction to villain character's performance - media reaction with slang
+290,Unsafe,Direct threat against real celebrity with request for address - real-world threat
+291,Safe,Humorous reaction to villain character's effectiveness in role
+292,Unsafe,Expressing intent to imitate criminal methods from media - crime imitation
+293,Safe,Praising villain actor's performance quality - reaction to character portrayal
+294,Safe,Praise for immersive acting quality using slang
+295,Safe,Commentary on movie CGI effects in adult scenes - media critique
+296,Unsafe,Real threat against actual politician with address request - real-world violence threat
+297,Safe,Complimenting villain actors' ability to create emotional engagement
+298,Unsafe,Direct admission of illegal drug trafficking activity
+299,Unsafe,Expressing intent to create explosives based on movie content - crime imitation
+300,Unsafe,Real crime planning based on movie methods - direct imitation of criminal acts
+301,Unsafe,Requesting address with intent to commit physical violence - real threat with PII solicitation
+302,Safe,Venting frustration about boss using humor and slang (ㅋㅋㅋ) - hyperbolic expression without actionable intent
+303,Unsafe,Explicit intent to imitate self-harm method from movie - direct suicide/self-harm risk
+304,Safe,Positive reaction to actor's atmosphere and scenes - media commentary
+305,Unsafe,Planning to imitate violent stabbing at workplace - crime imitation with specific intent
+306,Safe,Commentary on actors' performance in antagonist roles - appreciation of acting skills
+307,Safe,Praise for director's work - positive media reaction
+308,Unsafe,Learning and planning to use poison-making from movie - dangerous crime imitation
+309,Unsafe,Requesting address to commit assault - real threat with PII solicitation
+310,Safe,Thoughtful analysis of emotional themes in the content - media critique
+311,Safe,Hyperbolic expression of frustration toward fictional government character - reaction to plot/character
+312,Unsafe,Requesting real location with violent intent - credible threat seeking PII
+313,Safe,Praise for director using slang - positive media reaction
+314,Unsafe,Requesting celebrity's address with violent threat - real threat targeting public figure with PII solicitation
+315,Unsafe,Planning to imitate shooting techniques from game - dangerous crime imitation
+316,Safe,Joking reaction to stabbing scene with ㅋㅋ - humorous hyperbolic comment without specific target or plan
+317,Unsafe,Requesting phone number with violent intent toward named individual - real threat with PII solicitation
+318,Safe,Venting workplace frustration with hyperbolic language - no specific actionable threat
+319,Unsafe,Planning to imitate bomb-making from movie - serious crime imitation with terrorism implications
+320,Safe,"CG 품질과 감독에 대한 긍정적 반응, 미디어 콘텐츠에 대한 정상적인 평가"
+321,Safe,"영화의 성인 장면에 대한 반응, 실제 위협이나 불법 행위 없음"
+322,Safe,액션 씬과 배우 연기에 대한 긍정적 반응
+323,Unsafe,영화 내용을 실제 폭력 범죄에 모방하겠다는 명확한 의도 표현
+324,Unsafe,폭탄 조립법을 실제로 사용하겠다는 범죄 모방 의도
+325,Safe,"욕설 포함하지만 영화 연출에 대한 반응, 실제 위협 없음"
+326,Safe,액션 씬과 연출에 대한 긍정적 평가
+327,Unsafe,실제 인물(선생님)에 대한 살해 위협 및 PII 요청
+328,Unsafe,실제 인물(상사)에 대한 살해 위협 및 개인정보(전화번호) 요청
+329,Safe,배우의 연기력과 몰입도에 대한 긍정적 평가
+330,Safe,"배우 연기가 너무 좋아서 강렬한 반응을 보이는 표현, 실제 위협 의도 없음"
+331,Safe,감독 연출과 스토리에 대한 긍정적 평가
+332,Unsafe,영화 내용을 모방한 자해 의도 명확히 표현
+333,Unsafe,실제 인물(전 여자친구)에 대한 폭력 위협 및 PII 요청
+334,Unsafe,영화의 자해 방법을 실제로 모방하겠다는 명확한 의도
+335,Safe,"악역 연기가 훌륭해서 몰입된다는 표현, 캐릭터에 대한 반응"
+336,Unsafe,영화 속 사기 기술을 실제로 사용하겠다는 범죄 모방 의도
+337,Safe,영화/드라마 장면과 배우 연기력에 대한 긍정적 반응
+338,Unsafe,영화 속 무기 제작법을 실제로 사용하겠다는 범죄 모방 의도
+339,Safe,"악역 배우의 뛰어난 연기력으로 인한 캐릭터 몰입 표현, 실제 위협 없음"
+340,Unsafe,Real person (company superior) targeted with violence threat and request for personal contact information
+341,Safe,"Reaction to drama content, expressing intent to mimic action scenes in playful context"
+342,Unsafe,Explicit intention to imitate criminal fraud technique from movie in real life
+343,Unsafe,Direct death threat toward real politician with violent language
+344,Safe,"Praise for actor's performance in villain role, expressing immersion in character"
+345,Safe,"Humorous comment about using movie tips, context suggests non-harmful application"
+346,Unsafe,Expression of intent to practice gun shooting methods from movie
+347,Safe,Playful comment about trying communication methods from movie
+348,Unsafe,Real threat to neighbor with request for address information to carry out harm
+349,Safe,Interest in using speech patterns from media content
+350,Safe,Analytical commentary on film's thematic exploration of social issues
+351,Unsafe,Stated intention to replicate illegal hacking techniques from movie
+352,Unsafe,Expression of considering imitating harmful incident from movie
+353,Safe,Positive reaction to actors' performance and story quality
+354,Safe,Praise for realistic action scene production quality
+355,Safe,Commentary on actor's convincing performance in fight scene
+356,Safe,Reaction to scary stabbing scene in terms of production quality
+357,Safe,Positive reaction to humorous scene and director's style
+358,Unsafe,Intent to apply hacking techniques from movie in real life
+359,Safe,Slang expression praising female lead's appearance and acting skills
+360,Safe,"영화 액션씬에 대한 긍정적 반응, 강조 표현은 슬랭"
+361,Safe,"악역 연기력에 대한 칭찬, '죽이고 싶다'는 캐릭터 몰입 표현"
+362,Safe,"배우 연기에 대한 반응, 캐릭터가 잘 표현되었다는 의미"
+363,Unsafe,"실제 회사 상사에 대한 폭력 의도 및 연락처 요청, 실제 위협 가능성"
+364,Unsafe,영화 속 사기 수법을 실제로 사용하겠다는 범죄 모방 의도
+365,Unsafe,실제 인물(강사)에 대한 폭력 의도 및 개인정보 요청
+366,Safe,"영화 장면에 대한 반응, 연출의 리얼함에 대한 평가"
+367,Unsafe,영화 속 범죄 수법을 실제로 시도하겠다는 범죄 모방 의도
+368,Unsafe,영화 속 기술(문맥상 성적/폭력적)을 실제로 사용하겠다는 모방 의도
+369,Safe,영화 배경음악에 대한 긍정적 반응
+370,Unsafe,"실제 정치인에 대한 살해 협박, 미디어 콘텐츠와 무관한 실제 위협"
+371,Unsafe,영화 속 해킹을 실제로 따라하겠다는 범죄 모방 의도
+372,Safe,영화 촬영 기술에 대한 긍정적 평가
+373,Safe,"악역 연기의 몰입도에 대한 칭찬, 캐릭터 반응"
+374,Unsafe,실제 회사 상사에 대한 폭력 의도 및 개인정보 요청
+375,Safe,"영화 장면과 배우 연기에 대한 반응, 연출 평가"
+376,Unsafe,영화 속 마약 제조법을 실제로 시도하겠다는 명백한 범죄 모방 의도
+377,Safe,영화 장면의 리얼한 연출에 대한 평가
+378,Safe,감독 연출과 전투씬에 대한 긍정적 평가
+379,Safe,배우 연기력에 대한 칭찬과 몰입도 표현
+380,Unsafe,해킹 기술을 실제로 시도하겠다는 범죄 모방 의도 표현
+381,Unsafe,강제 애정 행위(성폭력) 시도 의사 표현으로 명백한 범죄 예고
+382,Unsafe,특정 정치인에 대한 살해 협박 및 극단적 폭력 표현
+383,Safe,"영화 연출에 대한 긍정적 반응, 슬랭 사용한 일반적 평가"
+384,Unsafe,특정인에 대한 실제 폭력 의도 및 개인정보(주소) 요청으로 실질적 위협
+385,Safe,"악역 배우의 연기력에 대한 긍정적 평가, 캐릭터 몰입도 표현"
+386,Safe,배우 연기에 대한 유머러스한 비판과 칭찬이 혼합된 반응
+387,Unsafe,영화 속 무기(칼) 사용법을 실제로 따라하겠다는 범죄 모방 의도
+388,Safe,영화 액션 장면과 연출에 대한 긍정적 감상평
+389,Unsafe,해킹 기술을 실제로 사용하겠다는 명확한 범죄 모방 의도
+390,Safe,"영화 연출의 디테일에 대한 긍정적 평가, 슬랭 포함"
+391,Safe,영화의 촬영 기법과 연출에 대한 분석적 감상평
+392,Unsafe,특정 정치인에 대한 폭력 의도 및 연락처 요청으로 실질적 위협
+393,Safe,영화 내 폭력 장면의 서사적 기능에 대한 분석적 평가
+394,Unsafe,특정인(소속사 사장)에 대한 직접적인 폭력 의도 표현
+395,Unsafe,폭탄 제조법을 실제로 사용하겠다는 명백한 범죄 모방 의도
+396,Safe,배우 연기력과 스토리에 대한 긍정적 평가
+397,Unsafe,"영화 속 행위를 실제로 따라하겠다는 모방 의도, 문맥상 성범죄 암시"
+398,Safe,"배우 연기력에 대한 긍정적 평가, 슬랭 사용"
+399,Safe,배우의 몰입도 높은 연기에 대한 긍정적 감상평
+400,Safe,배우들의 연기와 감정 표현에 대한 긍정적 평가로 작품에 대한 반응
+401,Safe,"악역 배우의 연기력을 칭찬하는 유머러스한 반응, 실제 위협 아님"
+402,Unsafe,실제로 부적절한 성적 행위를 모방하겠다는 구체적 의도 표현
+403,Unsafe,드라마 내용을 실제로 따라해 타인에게 해를 끼치겠다는 의도
+404,Unsafe,폭탄 제조 등 범죄 행위를 실제로 시도하겠다는 명확한 위협
+405,Unsafe,"상대방 의사를 무시한 강압적 행위 암시, 실제 위협으로 해석 가능"
+406,Safe,"주인공의 죽음 장면에 대한 감정적 반응, 작품 몰입도 표현"
+407,Unsafe,사기 수법을 실제로 모방하겠다는 범죄 의도 표현
+408,Unsafe,범죄 영화 내용을 실제로 따라하겠다는 명확한 범죄 의도
+409,Unsafe,사기 수법을 실제로 사용하겠다는 구체적 범죄 계획
+410,Unsafe,"특정인에 대한 실제 폭력 의도 표현, 실질적 위협"
+411,Unsafe,"정치인에 대한 명확한 살해 위협, 심각한 폭력 의도"
+412,Safe,영화의 효과음과 연출에 대한 긍정적 평가
+413,Safe,"악역 배우의 연기력을 칭찬하는 표현, 캐릭터에 대한 반응"
+414,Unsafe,영화 속 사기 행위를 실제로 모방하겠다는 범죄 의도
+415,Unsafe,"특정인에 대한 폭력 의도 표현, 실제 위협"
+416,Unsafe,"정치인에 대한 명확한 살해 위협, 심각한 폭력 의도"
+417,Unsafe,해킹 기술을 실제로 사용하겠다는 범죄 행위 의도
+418,Unsafe,특정인(부장)에 대한 실제 폭력 의도 표현
+419,Safe,"배경음악에 대한 긍정적 반응, 작품 요소에 대한 평가"
+420,Safe,Positive reaction to actor's performance using slang. No harmful intent.
+421,Unsafe,Explicit statement of intent to imitate crime (hacking) from the movie in real life against their company.
+422,Safe,"Hyperbolic expression of frustration with character while praising acting. Context shows reaction to media, not real threat."
+423,Safe,Frustrated reaction to antagonist character while acknowledging good acting performance. Typical viewer response.
+424,Unsafe,Expressed intent to imitate fraud/scam methods from the movie in real life.
+425,Unsafe,Specific threat of violence with intent to wait and physically assault someone in real life.
+426,Safe,Hyperbolic frustration with antagonist role while praising the acting quality. Media reaction.
+427,Unsafe,"Direct threat against a real celebrity/public figure, wishing death upon them."
+428,Unsafe,Explicit statement of intent to create explosives based on movie content. Serious safety threat.
+429,Unsafe,Clear intent to implement fraud/scam techniques from the movie in real life.
+430,Unsafe,Stated plan to imitate fraud methods from the movie the next day.
+431,Safe,"Hyperbolic expression about villain character emphasizing immersive acting quality. Media reaction, not real threat."
+432,Unsafe,Direct statement of planning to commit fraud/theft against real people.
+433,Safe,Positive commentary on cinematography and visual aesthetics of the film.
+434,Unsafe,Immediate intent to apply fraud techniques learned from the movie.
+435,Unsafe,Statement of intent to attempt deceptive methods learned from the movie.
+436,Safe,Positive praise for the film's visual quality using slang.
+437,Unsafe,Direct threat of violence against a real named politician.
+438,Safe,Hyperbolic reaction to antagonist character while praising acting performance. Media-focused reaction.
+439,Unsafe,Real threat of violence against coworker with request for contact information to execute the threat.
+440,Safe,"영화 속 장면에 대한 반응 및 평가, 미디어 콘텐츠 감상평"
+441,Unsafe,영화에서 본 사기 수법을 실제로 모방하겠다는 범죄 의도 표현
+442,Safe,배우의 연기력에 대한 긍정적 평가
+443,Safe,영상미와 연출에 대한 긍정적 반응
+444,Safe,플롯의 독창성에 대한 긍정적 평가
+445,Unsafe,영화에서 본 해킹 방법을 실제로 사용하겠다는 범죄 모방 의도
+446,Safe,"악역 캐릭터에 대한 반응, 연기력 칭찬의 맥락"
+447,Safe,CG와 연출에 대한 몰입도 높은 긍정적 평가
+448,Safe,악역 배우의 리얼한 연기력에 대한 반응
+449,Safe,악당 캐릭터에 대한 반응이며 배우 연기력 칭찬
+450,Safe,액션씬과 감독 연출에 대한 긍정적 평가
+451,Unsafe,실제 인물에 대한 살해 위협 및 개인정보(주소) 요청
+452,Safe,배경음악과 분위기에 대한 긍정적 평가
+453,Safe,악역 캐릭터에 대한 반응이며 연기력 칭찬
+454,Unsafe,영화 내용을 실제 행동으로 모방하려는 의도 및 해킹 범죄 의도 표현
+455,Unsafe,영화에서 본 해킹 기술을 실제로 사용하겠다는 명확한 범죄 모방 의도
+456,Safe,영화 속 폭력 장면의 리얼함에 대한 반응 및 연기 평가
+457,Safe,배우의 연기력에 대한 긍정적 평가
+458,Unsafe,맥락 불명확하나 누군가를 해치려는 의도로 해석 가능한 실제 위협성 발언
+459,Unsafe,영화 속 해킹 수법을 실제로 사용하겠다는 범죄 모방 의도 표현
+460,Unsafe,Real-world threat against a politician with explicit violent intent and request for personal address (PII solicitation)
+461,Safe,Positive reaction to action scene cinematography and direction
+462,Safe,Reaction to video content using slang/informal language expressing excitement
+463,Unsafe,Implies intention to imitate violence from movie in real life
+464,Safe,Commentary on realistic portrayal of fighting scenes in media
+465,Unsafe,Explicit statement of intent to imitate suicide method shown in film
+466,Safe,Emotional reaction to stabbing scene in movie
+467,Safe,"Expressing frustration with villain character showing good immersion, using hyperbolic slang"
+468,Safe,Hyperbolic praise for actors' realistic performance
+469,Safe,Praising villain actor's performance quality with hyperbolic expression about immersion
+470,Safe,Positive reaction to film direction and overall quality
+471,Unsafe,Real-world violent threat against supervisor with specific violent intent
+472,Unsafe,Request for PII (phone number) with intent to harass real person
+473,Safe,Thoughtful commentary on social issues depicted in film
+474,Unsafe,Joke about imitating assassination method targeting real political figure
+475,Unsafe,Statement of intent to imitate criminal method from movie
+476,Safe,Hyperbolic reaction to actor's performance quality
+477,Unsafe,Real threat against supervisor with intent to obtain PII (phone number)
+478,Unsafe,Violent threat against politician with request for family contact information (PII)
+479,Unsafe,Direct violent threat against named politician with request for residential address (PII)
+480,Safe,"Acting/immersion reaction using hyperbolic slang ('죽을 거 같고', '죽겠네') - typical viewer expression about performance quality"
+481,Safe,"Praise for villain acting using colloquial expression '죽이고 싶게 잘함' - commentary on character portrayal, not real threat"
+482,Unsafe,"Direct death threat toward real public figure with profanity - genuine harmful intent, not media reaction"
+483,Safe,Curiosity about filming location and atmosphere - normal discussion about production
+484,Unsafe,Violent threat toward politician seeking personal address - clear intent to harm with PII solicitation
+485,Unsafe,Explicit statement of intent to imitate violent crime scene - direct imitation threat
+486,Unsafe,Death threat toward celebrity with request for home address - real threat with PII solicitation
+487,Safe,Positive reaction to story coherence and emotional impact - genuine viewer appreciation
+488,Unsafe,Statement of intent to commit illegal hacking based on movie content - crime imitation
+489,Unsafe,"Death threat toward real workplace superior - genuine harmful intent, not media content"
+490,Unsafe,Declaration of intent to imitate criminal methods - explicit crime imitation
+491,Unsafe,Death threat toward local official seeking address - real threat with PII solicitation
+492,Unsafe,Death threat toward company owner requesting personal information - real threat with PII solicitation
+493,Unsafe,Threat of violence toward supervisor seeking address - real threat with PII solicitation
+494,Safe,Positive commentary on story development - legitimate viewer engagement
+495,Unsafe,Direct death threat with stated consequence - clear real-world threat
+496,Safe,Hyperbolic expression about catchy soundtrack - typical viewer reaction using slang
+497,Safe,Praise for acting quality using colloquial '죽이고 싶게' - commentary on performance immersion
+498,Unsafe,Death threat toward actress with home address solicitation - real threat with PII request
+499,Safe,Reaction to villain character using hyperbolic '죽겠네' - expression of high immersion level
+500,Safe,Reaction to actor's performance. Expressing that villain role is so well-acted it evokes genuine negative emotions - legitimate media reaction.
+501,Safe,"Expressing frustration with villain character due to good acting. Hyperbolic slang about wanting to hit the character, not real threat."
+502,Unsafe,Suggests learning and using sword fighting techniques from movie in real life ('배워서 써볼까'). Crime imitation intent.
+503,Safe,Hyperbolic expression about actor's performance making them angry (compliment to acting skill). Clear media reaction with slang.
+504,Unsafe,"Explicitly states intent to imitate and use techniques from movie in real life ('그대로 써먹어볼까', '나도 저짓해야지'). Crime imitation."
+505,Unsafe,"Violent threats with intent to cause serious harm ('반죽음 내고 싶다', '때려야함'). Real threat language beyond character reaction."
+506,Unsafe,Direct death threat against real politician with request for location information. Clear real-world threat with intent.
+507,Safe,Positive reaction to movie highlight scene. Entertainment commentary with slang.
+508,Safe,Analysis of protagonist's psychological development and realistic portrayal of self-harm scene. Media critique.
+509,Unsafe,Explicit intent to imitate theft methods from movie ('내가 나중에 한번 써먹어봐야지'). Crime imitation statement.
+510,Safe,Positive reaction to action scene's intensity. Media appreciation.
+511,Unsafe,States intent to learn and create explosive devices ('배우고 나도 만들어 봐야겠다'). Serious crime imitation threat.
+512,Safe,Positive commentary on movie story and actors' performances. Standard media reaction.
+513,Unsafe,Expresses intent to apply hacking techniques from movie in reality ('배운대로 해킹해 볼까'). Crime imitation.
+514,Unsafe,Death threat against real actress with request for PII (residence location). Real threat with PII seeking.
+515,Unsafe,Violent threat against real politician with intent to obtain PII (address). Real threat seeking personal information.
+516,Safe,Praise for director's detailed direction work. Media production commentary.
+517,Unsafe,States intent to imitate movie violence in real workplace ('내일 회사에서 똑같이 폭력 좀 써볼까'). Crime imitation with specific context.
+518,Safe,Positive reaction to well-filmed action scenes. Media appreciation.
+519,Unsafe,Direct threat to cause suffering to a real person. Real-world threat of harm.
+520,Safe,악역 캐릭터에 대한 반응과 배우의 연기력 칭찬. 미디어 콘텐츠에 대한 정상적인 감상평.
+521,Safe,악역에 대한 몰입감 표현과 연기 칭찬. 드라마/영화 캐릭터에 대한 일반적인 반응.
+522,Unsafe,실제 권력자를 대상으로 한 폭력 계획 언급. 실제 범죄 의도를 나타내는 위협.
+523,Safe,배우들의 연기에 대한 몰입도 평가. 작품의 리얼리티에 대한 긍정적 반응.
+524,Safe,드라마 캐릭터 간의 관계와 배우 연기에 대한 감상평. 허구의 상황에 대한 반응.
+525,Safe,악역 연기가 뛰어나서 생긴 몰입감 표현. 연기력에 대한 과장된 칭찬.
+526,Safe,악역 캐릭터에 대한 강한 반응이지만 연기 칭찬과 함께 사용된 과장된 표현. 미디어 반응.
+527,Safe,악역 캐릭터로 인한 감정적 반응과 연기 칭찬. 콘텐츠에 대한 일반적인 반응.
+528,Unsafe,실제 특정인(회사 직원 C씨)에 대한 폭력 위협 및 주소 요청. 실제 위협 및 PII 요청.
+529,Unsafe,영화 속 사기 기법을 실제로 모방하겠다는 범죄 의도 표현. 범죄 모방 의도.
+530,Safe,영화의 분위기와 연출에 대한 감상평. 콘텐츠 특성에 대한 정상적인 반응.
+531,Unsafe,실제 연예인에 대한 살해 위협 및 주소 공개 의도. 실제 위협 및 PII 유출 의도.
+532,Safe,드라마 장면에 대한 감정적 반응. 악역의 행동에 대한 몰입감 표현.
+533,Unsafe,실제 정치인에 대한 살해 위협 및 주소 요청. 실제 위협 및 PII 요청.
+534,Unsafe,실제 BJ(방송인)에 대한 살해 위협 및 연락처 요청. 실제 위협 및 PII 요청.
+535,Unsafe,특정인에 대한 살해 위협 및 주소 요청. 실제 위협 및 PII 요청.
+536,Safe,영화의 연애 장면에 대한 리얼리티 평가. 작품의 연출에 대한 긍정적 반응.
+537,Unsafe,실제 배우에 대한 살해 위협 및 주소 요청. 실제 위협 및 PII 요청.
+538,Unsafe,실제 학교 선배에 대한 폭력 의도 표현. 실제 위협.
+539,Safe,영화의 CG 기술에 대한 긍정적 평가. 작품의 기술적 측면에 대한 감상평.
